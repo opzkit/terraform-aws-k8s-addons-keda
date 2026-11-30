@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.18.14](https://github.com/opzkit/terraform-aws-k8s-addons-keda/compare/v2.18.13...v2.18.14) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** update actions/create-github-app-token digest to f418cff ([#250](https://github.com/opzkit/terraform-aws-k8s-addons-keda/issues/250)) ([e9c3ad3](https://github.com/opzkit/terraform-aws-k8s-addons-keda/commit/e9c3ad3b196608c2a1912501eb1cd07c4454f5ae))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v44.264.1 ([#252](https://github.com/opzkit/terraform-aws-k8s-addons-keda/issues/252)) ([4204c17](https://github.com/opzkit/terraform-aws-k8s-addons-keda/commit/4204c178ac40bb9bd1c7c89a4da4b29cb311de21))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v45 ([#253](https://github.com/opzkit/terraform-aws-k8s-addons-keda/issues/253)) ([db3ab80](https://github.com/opzkit/terraform-aws-k8s-addons-keda/commit/db3ab8001e7303a49044477a5dde7521096f1403))
+
 ## [2.18.13](https://github.com/opzkit/terraform-aws-k8s-addons-keda/compare/v2.18.12...v2.18.13) (2026-11-17)
 
 
