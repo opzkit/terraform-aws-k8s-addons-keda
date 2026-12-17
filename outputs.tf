@@ -1,6 +1,6 @@
 locals {
   keda_yaml = file("${path.module}/keda.yaml")
-  version   = "2.21.1"
+  version   = "2.21.2"
 }
 
 output "addons" {
