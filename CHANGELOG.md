@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.18.15](https://github.com/opzkit/terraform-aws-k8s-addons-keda/compare/v2.18.14...v2.18.15) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action digest to 551209b ([#259](https://github.com/opzkit/terraform-aws-k8s-addons-keda/issues/259)) ([5784f42](https://github.com/opzkit/terraform-aws-k8s-addons-keda/commit/5784f42113cac97f51248c423cb9be2e26907c8e))
+
 ## [2.18.14](https://github.com/opzkit/terraform-aws-k8s-addons-keda/compare/v2.18.13...v2.18.14) (2026-12-17)
 
 
